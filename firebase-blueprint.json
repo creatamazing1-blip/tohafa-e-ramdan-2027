@@ -1,0 +1,161 @@
+{
+  "entities": {
+    "Donation": {
+      "title": "Donation",
+      "description": "A recorded community donation for TOHAFA E RAMDAN 2027.",
+      "type": "object",
+      "properties": {
+        "donorName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100,
+          "description": "Full name of the donor."
+        },
+        "amount": {
+          "type": "number",
+          "description": "Donation amount in Indian Rupees (INR), strictly positive."
+        },
+        "date": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 10,
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+          "description": "Donation date in YYYY-MM-DD format."
+        },
+        "category": {
+          "type": "string",
+          "enum": ["cash", "online"],
+          "description": "Payment mode: cash or online."
+        },
+        "description": {
+          "type": "string",
+          "maxLength": 300,
+          "description": "Optional note or reference for the donation."
+        },
+        "isApproved": {
+          "type": "boolean",
+          "description": "Whether the donation is approved for public ledger display."
+        },
+        "createdBy": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "description": "UID of the administrator who created the record."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the donation was created."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the donation was last updated."
+        }
+      },
+      "required": [
+        "donorName",
+        "amount",
+        "date",
+        "category",
+        "description",
+        "isApproved",
+        "createdBy",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "Expense": {
+      "title": "Expense",
+      "description": "A recorded campaign expense for TOHAFA E RAMDAN 2027.",
+      "type": "object",
+      "properties": {
+        "recipientName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100,
+          "description": "Recipient or vendor paid."
+        },
+        "amount": {
+          "type": "number",
+          "description": "Amount paid in Indian Rupees (INR), strictly positive."
+        },
+        "date": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 10,
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+          "description": "Expense date in YYYY-MM-DD format."
+        },
+        "purpose": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 300,
+          "description": "Purpose or breakdown of the expense."
+        },
+        "createdBy": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "description": "UID of the administrator who created the record."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the expense was created."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the expense was last updated."
+        }
+      },
+      "required": [
+        "recipientName",
+        "amount",
+        "date",
+        "purpose",
+        "createdBy",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "AdminUser": {
+      "title": "AdminUser",
+      "description": "Authorized administrator identity record.",
+      "type": "object",
+      "properties": {
+        "email": {
+          "type": "string",
+          "maxLength": 150,
+          "description": "Verified administrator email."
+        },
+        "displayName": {
+          "type": "string",
+          "maxLength": 100,
+          "description": "Administrator display name."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when admin access was granted."
+        }
+      },
+      "required": ["email", "displayName", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/donations/{donationId}": {
+      "schema": { "$ref": "#/entities/Donation" },
+      "description": "Community donations ledger; public visitors may read approved entries, only authorized admins may write."
+    },
+    "/expenses/{expenseId}": {
+      "schema": { "$ref": "#/entities/Expense" },
+      "description": "Campaign expenses ledger; public visitors may read entries, only authorized admins may write."
+    },
+    "/admins/{adminId}": {
+      "schema": { "$ref": "#/entities/AdminUser" },
+      "description": "Authorized admin allowlist documents; restricted to admins."
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "TOHAFA E RAMDAN 2027",
+  "description": "TOHAFA E RAMDAN 2027 community fundraising portal with a ₹1,00,000 target and real-time donation and expense transparency ledger.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
