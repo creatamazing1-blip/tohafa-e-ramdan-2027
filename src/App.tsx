@@ -894,10 +894,16 @@ export default function App() {
 
             <div className="w-16 h-0.5 bg-[#C49A48] mx-auto mb-7" />
 
+                        <div className="mb-7 mt-2">
+              <p className="font-display text-xl sm:text-3xl font-bold tracking-wide text-[#B08A3E]">
+                {lang === 'hi' ? 'हाफ़िज़ निसार साहब ईशाअती' : 'Hafiz Nisar Sahab Isha-ati'}
+              </p>
+              <div className="w-12 h-0.5 bg-[#C49A48] mx-auto mt-3" />
+            </div>
             <p className="text-base sm:text-lg leading-8 text-[#43564B]">
               {lang === 'hi'
-                ? 'कुछ ख़िदमतें ऐसी होती हैं, जो वक़्त के साथ भुलाई नहीं जातीं, बल्कि दिलों में हमेशा ज़िंदा रहती हैं। नूरानी मस्जिद, कारकिन में 10 से अधिक वर्षों तक तरावीह की इमामत करने वाले हमारे अज़ीज़ हाफ़िज़ निसार साहब ईशाअती की ख़िदमत के प्रति शुक्रिया और मोहब्बत का इज़हार करते हुए, हम सब मिलकर रमज़ान 2027 में उन्हें एक ख़ास तोहफ़ा पेश करना चाहते हैं। यह तोहफ़ा हमारी सामूहिक मोहब्बत, एहतराम और दिली दुआओं की एक छोटी-सी निशानी है।'
-                : 'Some acts of service are never forgotten; they remain alive in our hearts. In appreciation of our beloved Hafiz Nisar Sahab Isha-ati, who has led Taraweeh prayers at Noorani Masjid, Karkin for over 10 years, we are coming together to present him with a special gift in Ramadan 2027. This gift is a small expression of our collective love, respect and heartfelt gratitude.'}
+                ? 'कुछ ख़िदमतें ऐसी होती हैं, जो वक़्त के साथ भुलाई नहीं जातीं, बल्कि दिलों में हमेशा ज़िंदा रहती हैं। नूरानी मस्जिद, कारकिन में 10 से अधिक वर्षों तक तरावीह की इमामत करने वाले हमारे अज़ीज़ की ख़िदमत के प्रति शुक्रिया और मोहब्बत का इज़हार करते हुए, हम सब मिलकर रमज़ान 2027 में उन्हें एक ख़ास तोहफ़ा पेश करना चाहते हैं। यह तोहफ़ा हमारी सामूहिक मोहब्बत, एहतराम और दिली दुआओं की एक छोटी-सी निशानी है।'
+                : 'Some acts of service are never forgotten; they remain alive in our hearts. In appreciation of his service, we are coming together to present him with a special gift in Ramadan 2027. This gift is a small expression of our collective love, respect and heartfelt gratitude.'}
             </p>
           </div>
         </section>
