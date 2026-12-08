@@ -44,9 +44,9 @@ export const copy = {
     heroTitle: 'TOHAFA E RAMDAN 2027',
     heroSubtitle:
       'A transparent community fundraising effort to present a reliable two-wheeler gift for Ramadan 2027, with every rupee of contributions and expenses verified openly.',
-    heroPrimaryCta: 'View Live Ledger',
-    heroSecondaryCta: 'Vehicle Presentation',
-    targetLabel: 'Fundraising Target',
+    heroPrimaryCta: 'Explore the Initiative',
+    heroSecondaryCta: 'View the Gift',
+    targetLabel: 'Community Gift Target',
     targetValueFormatted: '₹1,00,000',
     raisedLabel: 'Total Donations',
     progressLabel: 'Fundraising Progress',
