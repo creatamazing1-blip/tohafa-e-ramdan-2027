@@ -56,8 +56,8 @@ import {
   Language,
 } from './types';
 
-const HERO_COURTYARD_IMG = '/src/assets/images/islamic_courtyard_detail_1796671593285.jpg';
-const MOTORCYCLE_SHOWCASE_IMG = '/src/assets/images/motorcycle_gift_hero_1796671593659.jpg';
+const HERO_COURTYARD_IMG = '/images/islamic_courtyard_detail_1796671593285.jpg';
+const MOTORCYCLE_SHOWCASE_IMG = '/images/motorcycle_gift_hero_1796671593659.jpg';
 
 type DonationFilter = 'all' | 'cash' | 'online' | 'approved' | 'hidden';
 
