@@ -156,7 +156,7 @@ export const copy = {
     brand: 'TOHAFA E RAMDAN 2027',
     navOverview: 'सारांश',
     navShowcase: 'वाहन भेंट',
-    navDonations: 'सामुदायिक योगदान'
+    navDonations: 'सामुदायिक योगदान',
     navExpenses: 'खर्च विवरण',
     adminSignIn: 'एडमिन लॉगिन',
     adminSignOut: 'लॉग आउट',
