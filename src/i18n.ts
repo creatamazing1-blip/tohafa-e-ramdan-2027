@@ -43,7 +43,7 @@ export const copy = {
     heroEyebrow: 'Ramadan 2027 Community Initiative',
     heroTitle: 'TOHAFA E RAMDAN 2027',
     heroSubtitle:
-      'A transparent community fundraising effort to present a reliable two-wheeler gift for Ramadan 2027, with every rupee of contributions and expenses verified openly.',
+      'Some acts of service are remembered not just in words, but forever in our hearts. In appreciation of our beloved Hafiz Nisar Sahab Isha-ati, who has led Taraweeh prayers at Noorani Masjid, Karkin for over 10 years, we come together to present a small token of our love, respect and gratitude. Let us make Ramadan 2027 a truly special and memorable occasion for him.',
     heroPrimaryCta: 'Explore the Initiative',
     heroSecondaryCta: 'View the Gift',
     targetLabel: 'Community Gift Target',
@@ -165,7 +165,7 @@ export const copy = {
     heroEyebrow: 'रमज़ान 2027 सामुदायिक पहल',
     heroTitle: 'TOHAFA E RAMDAN 2027',
     heroSubtitle:
-      'रमज़ान 2027 के लिए एक विश्वसनीय दोपहिया वाहन भेंट हेतु पारदर्शी सामुदायिक सहयोग अभियान, जहाँ हर रुपये का दान और खर्च खुले रूप में दर्ज है।',
+      'कुछ ख़िदमतें ऐसी होती हैं, जो सिर्फ़ लफ़्ज़ों में नहीं, दिलों में याद रखी जाती हैं। नूरानी मस्जिद, कारकिन में 10 से अधिक वर्षों तक तरावीह की इमामत करने वाले हमारे प्यारे हाफ़िज़ निसार साहब ईशाअती की ख़िदमत के लिए, हम सबकी ओर से मोहब्बत और एहतराम का एक छोटा-सा तोहफ़ा। आइए, रमज़ान 2027 को उनके लिए एक ख़ास और यादगार लम्हा बनाएँ।',
     heroPrimaryCta: 'लाइव खाता देखें',
     heroSecondaryCta: 'वाहन विवरण',
     targetLabel: 'अभियान लक्ष्य',
