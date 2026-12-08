@@ -43,7 +43,7 @@ export const copy = {
     heroEyebrow: 'Ramadan 2027 Community Initiative',
     heroTitle: 'TOHAFA E RAMDAN 2027',
     heroSubtitle:
-      'Some acts of service are remembered not just in words, but forever in our hearts. In appreciation of our beloved Hafiz Nisar Sahab Isha-ati, who has led Taraweeh prayers at Noorani Masjid, Karkin for over 10 years, we come together to present a small token of our love, respect and gratitude. Let us make Ramadan 2027 a truly special and memorable occasion for him.',
+      'Let’s make Ramadan 2027 memorable with a special gift.',
     heroPrimaryCta: 'Explore the Initiative',
     heroSecondaryCta: 'View the Gift',
     targetLabel: 'Community Gift Target',
@@ -150,7 +150,7 @@ export const copy = {
     authError: 'Sign-in could not be completed. Please try again.',
     writeError: 'Could not save changes to Firestore. Verify administrator permissions.',
     footerTitle: 'TOHAFA E RAMDAN 2027',
-    footerNote: 'लक्ष्य ₹1,00,000 · पारदर्शी सामुदायिक योगदान एवं खर्च का रिकॉर्ड।',
+    footerNote: 'Goal ₹1,00,000 · Transparent record of community contributions and expenses.',
   },
   hi: {
     brand: 'TOHAFA E RAMDAN 2027',
@@ -165,7 +165,7 @@ export const copy = {
     heroEyebrow: 'रमज़ान 2027 सामुदायिक पहल',
     heroTitle: 'TOHAFA E RAMDAN 2027',
     heroSubtitle:
-      'कुछ ख़िदमतें ऐसी होती हैं, जो सिर्फ़ लफ़्ज़ों में नहीं, दिलों में याद रखी जाती हैं। नूरानी मस्जिद, कारकिन में 10 से अधिक वर्षों तक तरावीह की इमामत करने वाले हमारे प्यारे हाफ़िज़ निसार साहब ईशाअती की ख़िदमत के लिए, हम सबकी ओर से मोहब्बत और एहतराम का एक छोटा-सा तोहफ़ा। आइए, रमज़ान 2027 को उनके लिए एक ख़ास और यादगार लम्हा बनाएँ।',
+      'आइए, रमज़ान 2027 को एक यादगार तोहफ़े के साथ ख़ास बनाएँ।',
     heroPrimaryCta: 'लाइव खाता देखें',
     heroSecondaryCta: 'वाहन विवरण',
     targetLabel: 'अभियान लक्ष्य',
