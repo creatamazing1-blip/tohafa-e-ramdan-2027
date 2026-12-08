@@ -881,7 +881,26 @@ export default function App() {
             )}
           </div>
         </section>
+        {/* Our Purpose Section */}
+        <section id="our-purpose" className="py-16 sm:py-20 bg-[#F7F5EF] border-b border-[#E5EAE7]">
+          <div className="max-w-4xl mx-auto px-5 sm:px-8 text-center">
+            <p className="text-xs sm:text-sm tracking-[0.25em] uppercase font-semibold text-[#A47B32] mb-4">
+              {lang === 'hi' ? 'मोहब्बत और एहतराम का नज़राना' : 'A TOKEN OF LOVE & RESPECT'}
+            </p>
 
+            <h2 className="font-display text-2xl sm:text-4xl font-bold text-[#064E3B] mb-6">
+              {lang === 'hi' ? 'हमारी ओर से एक प्यारा-सा तोहफ़ा' : 'A Special Gift From All of Us'}
+            </h2>
+
+            <div className="w-16 h-0.5 bg-[#C49A48] mx-auto mb-7" />
+
+            <p className="text-base sm:text-lg leading-8 text-[#43564B]">
+              {lang === 'hi'
+                ? 'कुछ ख़िदमतें ऐसी होती हैं, जो वक़्त के साथ भुलाई नहीं जातीं, बल्कि दिलों में हमेशा ज़िंदा रहती हैं। नूरानी मस्जिद, कारकिन में 10 से अधिक वर्षों तक तरावीह की इमामत करने वाले हमारे अज़ीज़ हाफ़िज़ निसार साहब ईशाअती की ख़िदमत के प्रति शुक्रिया और मोहब्बत का इज़हार करते हुए, हम सब मिलकर रमज़ान 2027 में उन्हें एक ख़ास तोहफ़ा पेश करना चाहते हैं। यह तोहफ़ा हमारी सामूहिक मोहब्बत, एहतराम और दिली दुआओं की एक छोटी-सी निशानी है।'
+                : 'Some acts of service are never forgotten; they remain alive in our hearts. In appreciation of our beloved Hafiz Nisar Sahab Isha-ati, who has led Taraweeh prayers at Noorani Masjid, Karkin for over 10 years, we are coming together to present him with a special gift in Ramadan 2027. This gift is a small expression of our collective love, respect and heartfelt gratitude.'}
+            </p>
+          </div>
+        </section>
         {/* Motorcycle / Scooter Gift Showcase Section */}
         <section id="showcase" className="py-12 sm:py-16 bg-white border-b border-[#E5EAE7]">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
